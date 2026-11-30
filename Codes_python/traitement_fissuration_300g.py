@@ -51,9 +51,9 @@ mesure_exploitable = mesure[mesure['Exploitable'] == 1]
 p_fissure = mesure['Fissuration'].mean()
 p_exploitable = mesure['Exploitable'].mean()
 
-durete = 749.676036  #En HV
-E = 8.692147e+10 #Module de Young en GPa
 g = 9.81 #ms^-2
+durete = 749.676036*g  #En HV
+E = 8.692147e+4 #Module de Young en GPa
 F = 200*g #Force appliqué en N
 xi = 0.016 #
 
@@ -72,7 +72,7 @@ for i in range(N2):
         mesure_a[k] = mesure_exploitable.loc[i,'amoy']
         k = k + 1
        
-mesure_tenacite = xi*((E/durete)**0.5)*F/(mesure_c**0.5)
+mesure_tenacite = xi*((E/durete)**0.5)*F/(mesure_c**1.5)
 mesure_ratio = mesure_c/mesure_a
 mesure_ratio = mesure_ratio[~np.isnan(mesure_ratio)]
 

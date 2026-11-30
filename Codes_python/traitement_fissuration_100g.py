@@ -86,7 +86,7 @@ for i in range(N1):
 mesures_latex = mesures_latex.to_latex(label = 'Mesures de dureté du microindentateur pour 50 indentations à 50g')
 
 df_100g = pd.DataFrame([[durete, incertitude, p]], columns = ['Durete moyenne', 'Incertitude','Probabilité de fissure'])
-print(df_100g.loc[0,'Probabilité de fissure'])
+print(df_100g)
 
 # df = df.to_latex(label = 'Dureté du verre 3', index = False)
 # # print(mesures_latex)
