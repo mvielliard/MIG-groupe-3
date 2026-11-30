@@ -81,7 +81,7 @@ incertitude_tenacite = incertitude_type(mesure_tenacite)
 ratio = mesure_ratio.mean()
 incertitude_ratio = incertitude_type(mesure_ratio)
 
-df = pd.DataFrame([[tenacite,incertitude_tenacite,ratio,incertitude_ratio,p_fissure,p_exploitable]], 
+df_200g = pd.DataFrame([[tenacite,incertitude_tenacite,ratio,incertitude_ratio,p_fissure,p_exploitable]], 
                   columns = ['Tenacité','Incertitude Tenacité','c/a','incertitude c/a','Pfissure','exploitable'])
 
-print(df)
+print(df_200g)

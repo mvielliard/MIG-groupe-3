@@ -56,8 +56,8 @@ for i in range(N):
         mesures_durete[k] = mesure_exploitable.loc[i, 'Durete']
         k = k + 1
 
-plt.plot(mesures_durete)
-plt.show()
+# plt.plot(mesures_durete)
+# plt.show()
 durete = mesures_durete.mean()
 incertitude = incertitude_type(mesures_durete)
 
@@ -72,9 +72,9 @@ for i in range(N):
         mesures_latex.loc[i,'Fissuration'] = 'Oui'
 
 
-df = pd.DataFrame([[durete, incertitude, p]], columns = ['Durete moyenne', 'Incertitude','Probabilité de fissure'])
-# print(df)
+df_50g = pd.DataFrame([[durete, incertitude, p]], columns = ['Durete moyenne', 'Incertitude','Probabilité de fissure'])
+# print(df_50g)
 
-print(mesures_durete)
+print(df_50g.loc[0,'Probabilité de fissure'])
 
 
