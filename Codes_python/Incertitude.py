@@ -1,4 +1,5 @@
 import pandas as pd
+import numpy as np
 
 def drond(f,dx,x,i): ##Dériivation par rapport à la ième variable
     N = len(x)
@@ -38,7 +39,7 @@ cl = 5.784000e+03 #célerité des ondes longitudinales en m/s
 cs = 3.342000e+03 #célerité des ondes de cisaillement en m/s
 f = 5E3 #fréquece en khz
 F = [0.9608, 0.6523] #F_air, F_eau
-delta_F = [1E-2, 1E-2] #F_air, F_eau
+delta_F = [0.] #F_air, F_eau
 
 
 rs = [e,t(e,cs)]  #épaisseur , temps

@@ -52,7 +52,7 @@ p_fissure = mesure['Fissuration'].mean()
 p_exploitable = mesure['Exploitable'].mean()
 
 g = 9.81 #ms^-2
-durete = 749.676036*g  #En MMa
+durete = 749.676036*g  #En MPa
 E = 8.692147e+4 #Module de Young en MPa
 F = 200*g #Force appliqué en N
 xi = 0.016 #

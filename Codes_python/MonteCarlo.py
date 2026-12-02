@@ -87,22 +87,22 @@ def young_poisson(
     return df
 
 
-## Verre 1
+## Verre 3
 
 # Célérités mesurées directement (m/s)
-cl = 5738
-cs = 3333
+cl = 5784
+cs = 3343
 
 # Epaisseur (m)
-L = 18.984e-3
-u_L = 0.1e-3  # Tolérance
+L = 20.60e-3
+u_L = 0.2e-3  # Tolérance
 
 # Fréquence du signal (Hz)
 f = 5e6
 
 # Tensions mesurées
-T_air = 0.8223
-T_eau = 0.5344
+T_air = 0.9608
+T_eau = 0.6523
 
 # Tolérance constructeur sur les tensions : 0,2 % de la valeur mesurée
 # (domine l'incertitude statistique de type A, négligée ici : > 1000 essais)
