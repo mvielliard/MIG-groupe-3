@@ -28,17 +28,17 @@ def incertitude_type(x): #Calcul l'incertitude associé a une sére de N mesures
     return (u_x/N)**0.5
 
 
-mesure_1 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_1_300g.xlsx')
+mesure_1 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_1_300g.xlsx',usecols='B:K')
 mesure_1 = mesure_1.T
-mesure_2 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_2_300g.xlsx')
+mesure_2 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_2_300g.xlsx',usecols='B:K')
 mesure_2 = mesure_2.T
-mesure_3 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_3_300g.xlsx')
+mesure_3 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_3_300g.xlsx',usecols='B:K')
 mesure_3 = mesure_3.T 
-mesure_4 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_4_300g.xlsx')
+mesure_4 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_4_300g.xlsx',usecols='B:K')
 mesure_4 = mesure_4.T 
 
-# print(mesure_4)
-# print(mesure_3)
+print(mesure_4)
+print(mesure_3)
 
 mesure = pd.concat([mesure_1, mesure_2,mesure_3,mesure_4], ignore_index = True)
 mesure.columns = ['Distance','c1', 'c2', 'cmoy', 'Durete','amoy', 'Fissuration','Exploitable']

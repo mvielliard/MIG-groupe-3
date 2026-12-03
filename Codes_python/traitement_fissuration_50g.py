@@ -25,15 +25,15 @@ def incertitude_type(x): #Calcul l'incertitude associé a une sére de N mesures
     u_x = np.sum((x - x_moy)**2)/(N-1)
     return (u_x/N)**0.5
 
-mesure_1 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_1.xlsx')
+mesure_1 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_1.xlsx',usecols='B:K')
 mesure_1 = mesure_1.T
-mesure_2 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_2.xlsx')
+mesure_2 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_2.xlsx',usecols='B:K')
 mesure_2 = mesure_2.T
-mesure_3 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_3.xlsx')
+mesure_3 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_3.xlsx',usecols='B:K')
 mesure_3 = mesure_3.T 
-mesure_4 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_4.xlsx')
+mesure_4 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_4.xlsx',usecols='B:K')
 mesure_4 = mesure_4.T 
-mesure_5 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_5.xlsx')
+mesure_5 = pd.read_excel('Data\\Mesures_indenteur\\Filiation_5.xlsx',usecols='B:K')
 mesure_5 = mesure_5.T 
 
 
